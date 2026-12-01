@@ -9,6 +9,7 @@ During a software engineering internship, I built a payment cancellation workflo
 | Project | What I worked on |
 | --- | --- |
 | [Fish Image Classification](https://github.com/lim818/fish_project) | Academic computer vision system that connects image uploads and human review to a detection, segmentation and species-ranking pipeline. The README covers the model files required to reproduce inference. |
+| [Ask Pep](https://pepyang.com/#chat) | A portfolio Q&A interface built around a curated profile. I connected the browser experience to a Python API that calls Gemini and tracks usage. |
 | [PharmAssist](https://github.com/lim818/pharmassist) | Flask prototype that turns a JSON knowledge base into deterministic, inspectable rule matches. It includes a browser interface, JSON endpoints and report export for synthetic examples. |
 
 ## Technical capabilities
